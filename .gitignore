@@ -1,3 +1,5 @@
 *.pdf
 *.env
 *.png
+.idea
+__pycache__/
